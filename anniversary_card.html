@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alles Gute zum Hochzeitstag! ❤️</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Georgia', serif;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 50%, #f093fb 100%);
+            overflow: hidden;
+            position: relative;
+        }
+
+        .card {
+            background: rgba(255, 255, 255, 0.95);
+            padding: 60px 50px;
+            border-radius: 30px;
+            box-shadow: 0 30px 80px rgba(0, 0, 0, 0.3);
+            text-align: center;
+            max-width: 600px;
+            animation: fadeInScale 1.5s ease-out;
+            position: relative;
+            z-index: 10;
+        }
+
+        @keyframes fadeInScale {
+            0% {
+                opacity: 0;
+                transform: scale(0.8) translateY(30px);
+            }
+            100% {
+                opacity: 1;
+                transform: scale(1) translateY(0);
+            }
+        }
+
+        .card h1 {
+            font-size: 3em;
+            color: #d63384;
+            margin-bottom: 30px;
+            animation: pulse 2s ease-in-out infinite;
+        }
+
+        @keyframes pulse {
+            0%, 100% {
+                transform: scale(1);
+            }
+            50% {
+                transform: scale(1.05);
+            }
+        }
+
+        .card .message {
+            font-size: 1.4em;
+            color: #333;
+            line-height: 1.8;
+            margin-bottom: 30px;
+        }
+
+        .card .signature {
+            font-size: 1.3em;
+            color: #667eea;
+            font-style: italic;
+            margin-top: 40px;
+        }
+
+        /* Floating hearts */
+        .heart {
+            position: absolute;
+            font-size: 30px;
+            color: rgba(255, 255, 255, 0.7);
+            animation: float linear infinite;
+            pointer-events: none;
+        }
+
+        @keyframes float {
+            0% {
+                transform: translateY(100vh) rotate(0deg);
+                opacity: 0;
+            }
+            10% {
+                opacity: 1;
+            }
+            90% {
+                opacity: 1;
+            }
+            100% {
+                transform: translateY(-100px) rotate(360deg);
+                opacity: 0;
+            }
+        }
+
+        .heart:nth-child(1) { left: 10%; animation-duration: 8s; animation-delay: 0s; }
+        .heart:nth-child(2) { left: 20%; animation-duration: 10s; animation-delay: 2s; }
+        .heart:nth-child(3) { left: 30%; animation-duration: 9s; animation-delay: 1s; }
+        .heart:nth-child(4) { left: 40%; animation-duration: 11s; animation-delay: 3s; }
+        .heart:nth-child(5) { left: 50%; animation-duration: 8s; animation-delay: 0.5s; }
+        .heart:nth-child(6) { left: 60%; animation-duration: 10s; animation-delay: 2.5s; }
+        .heart:nth-child(7) { left: 70%; animation-duration: 9s; animation-delay: 1.5s; }
+        .heart:nth-child(8) { left: 80%; animation-duration: 11s; animation-delay: 3.5s; }
+        .heart:nth-child(9) { left: 90%; animation-duration: 8s; animation-delay: 0.8s; }
+
+        .sparkle {
+            position: absolute;
+            width: 4px;
+            height: 4px;
+            background: white;
+            border-radius: 50%;
+            animation: sparkle 3s ease-in-out infinite;
+            pointer-events: none;
+        }
+
+        @keyframes sparkle {
+            0%, 100% {
+                opacity: 0;
+                transform: scale(0);
+            }
+            50% {
+                opacity: 1;
+                transform: scale(1);
+            }
+        }
+
+        .sparkle:nth-child(10) { top: 10%; left: 15%; animation-delay: 0s; }
+        .sparkle:nth-child(11) { top: 20%; left: 85%; animation-delay: 0.5s; }
+        .sparkle:nth-child(12) { top: 30%; left: 10%; animation-delay: 1s; }
+        .sparkle:nth-child(13) { top: 40%; left: 90%; animation-delay: 1.5s; }
+        .sparkle:nth-child(14) { top: 60%; left: 5%; animation-delay: 2s; }
+        .sparkle:nth-child(15) { top: 70%; left: 95%; animation-delay: 2.5s; }
+        .sparkle:nth-child(16) { top: 80%; left: 20%; animation-delay: 0.3s; }
+        .sparkle:nth-child(17) { top: 90%; left: 80%; animation-delay: 0.8s; }
+
+        @media (max-width: 768px) {
+            .card {
+                padding: 40px 30px;
+                margin: 20px;
+            }
+            .card h1 {
+                font-size: 2em;
+            }
+            .card .message {
+                font-size: 1.1em;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Floating hearts -->
+    <div class="heart">❤️</div>
+    <div class="heart">💕</div>
+    <div class="heart">💖</div>
+    <div class="heart">💗</div>
+    <div class="heart">❤️</div>
+    <div class="heart">💕</div>
+    <div class="heart">💖</div>
+    <div class="heart">💗</div>
+    <div class="heart">❤️</div>
+
+    <!-- Sparkles -->
+    <div class="sparkle"></div>
+    <div class="sparkle"></div>
+    <div class="sparkle"></div>
+    <div class="sparkle"></div>
+    <div class="sparkle"></div>
+    <div class="sparkle"></div>
+    <div class="sparkle"></div>
+    <div class="sparkle"></div>
+
+    <!-- Main card -->
+    <div class="card">
+        <h1>❤️ Alles Gute zum Hochzeitstag! ❤️</h1>
+        <div class="message">
+            <p>Meine Liebste,</p>
+            <br>
+            <p>
+                Heute feiern wir nicht nur einen besonderen Tag,<br>
+                sondern all die wundervollen Momente,<br>
+                die wir zusammen erlebt haben.
+            </p>
+            <br>
+            <p>
+                Danke, dass du jeden Tag zu etwas Besonderem machst.<br>
+                Ich liebe dich mehr als Worte es je ausdrücken könnten.
+            </p>
+        </div>
+        <div class="signature">
+            In ewiger Liebe,<br>
+            Dein Mann 💕
+        </div>
+    </div>
+</body>
+</html>
